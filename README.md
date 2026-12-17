@@ -1,8 +1,8 @@
 # Mckenzie Yung
 
-**Full-Stack & AI Tooling Builder · Developer Workflows · Data & Mathematical Modeling**
+**Full-Stack, AI Agent Infrastructure & Quantitative Tooling Builder**
 
-I design and build practical software across developer tooling, AI agent workflows, full-stack web applications, and Python modeling pipelines. I care about local-first speed, clean system boundaries, and verifiable engineering outcomes.
+I build verifiable engineering systems across **AI agent memory & tool runtimes**, **quantitative backtesting & risk gates**, and **full-stack web applications**. Focused on clean system boundaries, zero-bloat architectures, and auditable state transitions.
 
 [![Email](https://img.shields.io/badge/Email-mckenzieyung2%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:mckenzieyung2@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-mckenzieyung2--jpg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mckenzieyung2-jpg)
@@ -15,34 +15,25 @@ I design and build practical software across developer tooling, AI agent workflo
 
 ---
 
-## Featured Public Project
+## Featured Systems
 
-### [OpenPath](https://github.com/mckenzieyung2-jpg/openpath) — Local-First Workspace Launcher for Developers
+### 1. [git-agent-memory](https://github.com/mckenzieyung2-jpg/git-agent-memory) — Git-Native Durable Memory Architecture for AI Agents
+`Node.js` · `JSON Schema` · `JSONL` · `Git Workflows` · `CI Tested`
 
-A lightweight macOS-first workspace launcher designed to eliminate repetitive context switching between directories, terminals, editors, and runtime environments.
+- Treats **Git + Markdown + append-only JSONL** as the durable source of truth for long-term agent memory, downgrading local vector databases to disposable, rebuildable caches.
+- Implements asynchronous queue syncing, idempotent session archiving, pre-write credential redaction (`sk-*`, Bearer tokens), dead-letter handling, and deterministic query recall with zero external runtime dependencies.
 
-- **Environment-Aware Discovery**: Scans local workspaces to identify Python, Node.js, mixed projects, `.venv` environments, and Conda configurations automatically.
-- **Direct Workflow Actions**: Turns directory trees into launcher cards with one-click jumps to Terminal, Finder, VS Code, and key entry points (`README`, configs, `src`, `tests`).
-- **Lightweight Architecture**: Built with `JavaScript`, `HTML/CSS`, `Python`, `SQL`, and `Shell` for fast local startup with minimal dependencies.
+### 2. [ashare-research-agent](https://github.com/mckenzieyung2-jpg/ashare-research-agent) — Quantitative Backtesting, Evidence DAG & 48-Tool Agent Runtime
+`Node.js` · `Python` · `Quantitative Research` · `Agent Protocols` · `CI Tested`
 
-<p align="center">
-  <a href="https://github.com/mckenzieyung2-jpg/openpath">
-    <img src="https://raw.githubusercontent.com/mckenzieyung2-jpg/openpath/main/assets/openpath-dashboard-overview.png" alt="OpenPath Dashboard Overview" width="760" />
-  </a>
-</p>
+- **Look-ahead-free A-share backtest engine** (`fill_rule=next_bar_open`) enforcing board-specific price limits (Main ±10%, ChiNext/STAR ±20%, BSE ±30%), liquidity gates, atomic JSON persistence, and decision traces (`RESEARCH / PAPER ONLY`).
+- **Evidence DAG & Shadow Validation**: frozen dataset snapshots with deterministic run signatures, counterfactual overlay evaluation with 10-day admission and rolling 20-day retirement gates, and hard `SELL` safety invariants.
+- **Machine-auditable 48-tool agent operating protocol** (`config/agent_operating_protocol.json`) enforcing read-only reconciliation previews and explicit mutation confirmation guards.
 
----
+### 3. Controlled AI-Human Collaboration Experiment Platform *(Private · Research)*
+`TypeScript` · `Next.js` · `React` · `Prisma` · `PostgreSQL` · `Python`
 
-## Engineering Focus & Experience
-
-> *Several of my recent systems—spanning full-stack platforms, AI agent tooling, and modeling repositories—are currently private. Architecture walkthroughs and live demos are available upon request.*
-
-| Area | What I Build |
-| --- | --- |
-| **Developer Tooling** | Local-first workspace launchers, project environment detection, and CLI/shell automation that reduce daily engineering friction. |
-| **AI Agent Workflows** | Modular agent skills, persistent conversation memory mechanisms, and structured multi-step execution tooling. |
-| **Full-Stack Web Apps** | Interactive TypeScript / JavaScript / Python web interfaces and structured platforms for experimentation and workflows. |
-| **Quantitative & Modeling** | Reproducible Python data pipelines, mathematical modeling workflows, and interactive GUI tools for analysis. |
+- Full-stack online between-subjects research platform comparing AI feedback conditions under unified LLM parameter controls, anti-contamination UX flows, and structured relational persistence. *(Architecture walkthrough available upon request.)*
 
 ---
 
@@ -50,16 +41,22 @@ A lightweight macOS-first workspace launcher designed to eliminate repetitive co
 
 | Category | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript (ES6+), Python, SQL, Bash / Shell |
-| **Frontend & UI** | HTML5, CSS3, Interactive Dashboards, Local-First Web Apps |
-| **Backend & Systems** | Node.js, Python Local Services, Relational Schemas (SQL), Automation Scripting |
-| **Tooling & Practices** | Git, GitHub CLI, macOS Developer Workflows, AI Agent Skill & Context Engineering |
+| **Languages** | TypeScript, JavaScript (Node.js / ES6+), Python, SQL, Bash / Shell |
+| **Full-Stack Web** | Next.js, React, Prisma, PostgreSQL, HTML5 / CSS3, Streamlit |
+| **AI & Agent Systems** | Git-Native Agent Memory, Tool Routing Protocols, Mutation Guards, Secret Redaction, Context Engineering |
+| **Data & Modeling** | Quantitative Backtesting, Hybrid Physics + ML Modeling (LightGBM / CSTR), Automated Testing (`node:test`, GitHub Actions) |
+
+---
+
+## Other Public Projects
+
+- **[OpenPath](https://github.com/mckenzieyung2-jpg/openpath)** — Lightweight macOS-first local workspace launcher prototype (`JavaScript`, `Python`, `SQL`).
 
 ---
 
 ## Contact
 
-Interested in **software engineering, full-stack, or AI tooling internships / roles** and open-source collaboration.
+Open to **software engineering, full-stack, and AI infrastructure / tooling internships & roles**.
 
 - **Email**: [mckenzieyung2@gmail.com](mailto:mckenzieyung2@gmail.com)
 - **GitHub**: [@mckenzieyung2-jpg](https://github.com/mckenzieyung2-jpg)
