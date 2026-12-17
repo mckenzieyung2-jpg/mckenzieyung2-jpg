@@ -18,13 +18,13 @@ I build verifiable engineering systems across **AI agent memory & tool runtimes*
 ## Featured Systems
 
 ### 1. [git-agent-memory](https://github.com/mckenzieyung2-jpg/git-agent-memory) — Git-Native Durable Memory Architecture for AI Agents
-`Node.js` · `JSON Schema` · `JSONL` · `Git Workflows` · `CI Tested`
+`Node.js` · `JSON Schema` · `JSONL` · `Git Workflows` · `node:test Suite`
 
 - Treats **Git + Markdown + append-only JSONL** as the durable source of truth for long-term agent memory, downgrading local vector databases to disposable, rebuildable caches.
 - Implements asynchronous queue syncing, idempotent session archiving, pre-write credential redaction (`sk-*`, Bearer tokens), dead-letter handling, and deterministic query recall with zero external runtime dependencies.
 
 ### 2. [ashare-research-agent](https://github.com/mckenzieyung2-jpg/ashare-research-agent) — Quantitative Backtesting, Evidence DAG & 48-Tool Agent Runtime
-`Node.js` · `Python` · `Quantitative Research` · `Agent Protocols` · `CI Tested`
+`Node.js` · `Python` · `Quantitative Research` · `Agent Protocols` · `node:test Suite`
 
 - **Look-ahead-free A-share backtest engine** (`fill_rule=next_bar_open`) enforcing board-specific price limits (Main ±10%, ChiNext/STAR ±20%, BSE ±30%), liquidity gates, atomic JSON persistence, and decision traces (`RESEARCH / PAPER ONLY`).
 - **Evidence DAG & Shadow Validation**: frozen dataset snapshots with deterministic run signatures, counterfactual overlay evaluation with 10-day admission and rolling 20-day retirement gates, and hard `SELL` safety invariants.
@@ -44,7 +44,7 @@ I build verifiable engineering systems across **AI agent memory & tool runtimes*
 | **Languages** | TypeScript, JavaScript (Node.js / ES6+), Python, SQL, Bash / Shell |
 | **Full-Stack Web** | Next.js, React, Prisma, PostgreSQL, HTML5 / CSS3, Streamlit |
 | **AI & Agent Systems** | Git-Native Agent Memory, Tool Routing Protocols, Mutation Guards, Secret Redaction, Context Engineering |
-| **Data & Modeling** | Quantitative Backtesting, Hybrid Physics + ML Modeling (LightGBM / CSTR), Automated Testing (`node:test`, GitHub Actions) |
+| **Data & Modeling** | Quantitative Backtesting, Hybrid Physics + ML Modeling (LightGBM / CSTR), Automated Testing (`node:test`) |
 
 ---
 
